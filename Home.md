@@ -26,4 +26,4 @@
 
 ### DNS
 
-* [[Celluloid::IO::Resolv]]: Partial duck type for Ruby's `Resolv`
+* [Celluloid::IO::DNSResolver](http://rubydoc.info/github/celluloid/celluloid-io/Celluloid/IO/DNSResolver): Asynchronous DNS resolution support for Celluloid::IO
