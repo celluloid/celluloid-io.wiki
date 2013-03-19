@@ -5,7 +5,7 @@
 
 ## API
 
-* [[Celluloid::IO]]: Include in classes to promote them to IO-aware Celluloid actors
+* [Celluloid::IO](http://rubydoc.info/github/celluloid/celluloid-io/Celluloid/IO): Include this module in classes to promote them to IO-aware Celluloid actors
 
 ### Socket Types
 
