@@ -13,7 +13,7 @@ class EchoServer
     # Since we included Celluloid::IO, we're actually making a
     # Celluloid::IO::TCPServer here
     @server = TCPServer.new(host, port)
-    run!
+    async.run
   end
 
   def finalize
@@ -21,7 +21,7 @@ class EchoServer
   end
 
   def run
-    loop { handle_connection! @server.accept }
+    loop { async.handle_connection @server.accept }
   end
 
   def handle_connection(socket)
@@ -56,8 +56,8 @@ comes in three forms:
   your class when you include Celluloid::IO.
 
 * __Asynchronous method calls:__ You may have noticed that while the methods
-  of EchoServer are named *run* and *handle_connection*, they're invoked as
-  *run!* and *handle_connection!*. This queues these methods to be executed
+  of EchoServer are named `run` and `handle_connection`, they're invoked as
+  `async.run` and `async.handle_connection`. This queues these methods to be executed
   after the current method is complete. You can queue up as many methods as
   you want, allowing asynchronous operation similar to the "call later" or
   "next tick" feature of Twisted, EventMachine, and Node. This echo server
