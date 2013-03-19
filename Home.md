@@ -1,5 +1,5 @@
-* [[Frequently Asked Questions]]
 * [[Basic Usage]]
+* [[Frequently Asked Questions]]
 * [[When should I use Celluloid::IO?]]
 * [[Using Celluloid::IO with existing 3rd party Ruby libraries]]
 
