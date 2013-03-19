@@ -66,7 +66,7 @@ comes in three forms:
 
 * __Reactor + Fibers:__ Celluloid::IO is a combination of Actor and Reactor
   concepts. The blocking mechanism used by the mailboxes of Celluloid::IO
-  actors is an [nio4r-powered reactor](https://github.com/celluloid/celluloid-io/blob/master/lib/celluloid/io/reactor).
+  actors is an [nio4r-powered reactor](https://github.com/celluloid/celluloid-io/blob/master/lib/celluloid/io/reactor.rb).
   When the current task needs to make a blocking I/O call, it first makes
   a non-blocking attempt, and if the socket isn't ready the current task
   is suspended until the reactor detects the operation is ready and resumes
