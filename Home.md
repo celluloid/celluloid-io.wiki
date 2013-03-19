@@ -2,6 +2,7 @@
 * [[Frequently Asked Questions]]
 * [[When should I use Celluloid::IO?]]
 * [[Using Celluloid::IO with existing Ruby libraries]]
+* [[Libraries that support Celluloid::IO]]
 
 ## API
 
