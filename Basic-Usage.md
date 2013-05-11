@@ -7,9 +7,9 @@ require 'celluloid/autostart'
 
 class EchoServer
   include Celluloid::IO
+  finalizer :shutdown
 
   def initialize(host, port)
-    EchoServer.finalizer(:close_socket)
     puts "*** Starting echo server on #{host}:#{port}"
 
     # Since we included Celluloid::IO, we're actually making a
@@ -18,7 +18,7 @@ class EchoServer
     async.run
   end
 
-  def close_socket
+  def shutdown
     @server.close if @server
   end
 
@@ -32,6 +32,7 @@ class EchoServer
     loop { socket.write socket.readpartial(4096) }
   rescue EOFError
     puts "*** #{host}:#{port} disconnected"
+    socket.close
   end
 end
 ```
