@@ -3,11 +3,13 @@ The following is an example of an echo server:
 
 ```ruby
 require 'celluloid/io'
+require 'celluloid/autostart'
 
 class EchoServer
   include Celluloid::IO
 
   def initialize(host, port)
+    EchoServer.finalizer(:close_socket)
     puts "*** Starting echo server on #{host}:#{port}"
 
     # Since we included Celluloid::IO, we're actually making a
@@ -16,7 +18,7 @@ class EchoServer
     async.run
   end
 
-  def finalize
+  def close_socket
     @server.close if @server
   end
 
