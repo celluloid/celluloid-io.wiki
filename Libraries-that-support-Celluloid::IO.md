@@ -1,6 +1,6 @@
 * [Celluloid::Redis](https://github.com/celluloid/celluloid-redis): Adds a Celluloid::IO-based connection class to `redis-rb`
 * [Reel](https://github.com/celluloid/reel): Celluloid::IO-powered web server
 * [The Http Gem](https://github.com/tarcieri/http): HTTP client with dependency injection API for socket classes ([example](https://github.com/tarcieri/http/blob/master/examples/celluloid.rb))
-* [Net::SSH](https://github.com/net-ssh/net-ssh): Pure Ruby SSH library. [Socket class can be overridden](https://github.com/net-ssh/net-ssh/blob/master/lib/net/ssh/transport/session.rb#L66) by passing the `:proxy` option into `Net::SSH::Transport::Session`'s constructor.
+* [Net::SSH](https://github.com/net-ssh/net-ssh) (and therefore Net::SCP and Net::SFTP): Pure Ruby SSH library. [Socket class can be overridden](https://github.com/net-ssh/net-ssh/blob/master/lib/net/ssh/transport/session.rb#L66) by passing the `:proxy` option into `Net::SSH::Transport::Session`'s constructor.
 * [ruby-mysql](https://github.com/rubencaro/ruby-mysql): Pure Ruby MySQL connector. [Socket class can be overridden](https://github.com/rubencaro/ruby-mysql/blob/celluloid_io/lib/mysql.rb#L25) at configuration using accessors to inner socket classes.
 * [FiberConnectionPool](https://github.com/rubencaro/fiber_connection_pool): A generic Fiber-based connection pool. Provides examples of use with [Reel](https://github.com/celluloid/reel) and [ruby-mysql](https://github.com/rubencaro/ruby-mysql).
