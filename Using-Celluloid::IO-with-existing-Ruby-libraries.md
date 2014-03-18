@@ -13,7 +13,7 @@ class FoobarConnection
 end
 ```
 
-The problem with this API is that it doesn't allow us to specify what type of socket we with to open. What we need is a dependency injection API which allows us to override TCPSocket and specify a different type of socket connection to open, in this case, a `Celluloid::IO::TCPSocket`. Here's one possible API:
+The problem with this API is that it doesn't allow us to specify what type of socket we want to open. What we need is a dependency injection API which allows us to override TCPSocket and specify a different type of socket connection to open, in this case, a `Celluloid::IO::TCPSocket`. Here's one possible API:
 
 ```ruby
 require 'tcpsocket'
