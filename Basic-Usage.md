@@ -59,7 +59,7 @@ comes in three forms:
   your class when you include `Celluloid::IO`.
 
 * __Asynchronous method calls:__ You may have noticed that while the methods
-  of EchoServer are named `run` and `handle_connection`, they're invoked as
+  of `EchoServer` are named `run` and `handle_connection`, they're invoked as
   `async.run` and `async.handle_connection`. This queues these methods to be executed
   after the current method is complete. You can queue up as many methods as
   you want, allowing asynchronous operation similar to the "call later" or
