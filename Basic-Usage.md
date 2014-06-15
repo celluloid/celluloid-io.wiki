@@ -37,11 +37,11 @@ class EchoServer
 end
 ```
 
-The very first thing including *Celluloid::IO* does is also include the
-*Celluloid* module, which promotes objects of this class to concurrent Celluloid
-actors each running in their own thread. Before trying to use Celluloid::IO
-you may want to [familiarize yourself with Celluloid in general](https://github.com/celluloid/celluloid/).
-Celluloid actors can each be thought of as being event loops. Celluloid::IO actors
+The very first thing including *`Celluloid::IO`* does is also include the
+*`Celluloid`* module, which promotes objects of this class to concurrent `Celluloid`
+actors each running in their own thread. Before trying to use `Celluloid::IO`
+you may want to [familiarize yourself with `Celluloid` in general](https://github.com/celluloid/celluloid/).
+`Celluloid` actors can each be thought of as being event loops. `Celluloid::IO` actors
 are heavier but have capabilities similar to other event loop-driven frameworks.
 
 While this looks like a normal Ruby TCP server, there aren't any threads, so
@@ -53,9 +53,9 @@ The magic in this server which allows it to handle multiple connections
 comes in three forms:
 
 * __Replacement classes:__ `Celluloid::IO` includes replacements for the core
-  TCPServer and TCPSocket classes which automatically use an evented mode
-  inside of `Celluloid::IO` actors. They're named `Celluloid::IO`::TCPServer and
-  `Celluloid::IO`::TCPSocket, so they're automatically available inside
+  `TCPServer` and `TCPSocket` classes which automatically use an evented mode
+  inside of `Celluloid::IO` actors. They're named `Celluloid::IO::TCPServer` and
+  `Celluloid::IO::TCPSocket`, so they're automatically available inside
   your class when you include `Celluloid::IO`.
 
 * __Asynchronous method calls:__ You may have noticed that while the methods
