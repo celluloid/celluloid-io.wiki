@@ -1,4 +1,4 @@
-To use Celluloid::IO, define a normal Ruby class that includes Celluloid::IO.
+To use `Celluloid::IO`, define a normal Ruby class that includes `Celluloid::IO`.
 The following is an example of an echo server:
 
 ```ruby
@@ -52,11 +52,11 @@ connections as you want, and it happens all within a single thread.
 The magic in this server which allows it to handle multiple connections
 comes in three forms:
 
-* __Replacement classes:__ Celluloid::IO includes replacements for the core
+* __Replacement classes:__ `Celluloid::IO` includes replacements for the core
   TCPServer and TCPSocket classes which automatically use an evented mode
-  inside of Celluloid::IO actors. They're named Celluloid::IO::TCPServer and
-  Celluloid::IO::TCPSocket, so they're automatically available inside
-  your class when you include Celluloid::IO.
+  inside of `Celluloid::IO` actors. They're named `Celluloid::IO`::TCPServer and
+  `Celluloid::IO`::TCPSocket, so they're automatically available inside
+  your class when you include `Celluloid::IO`.
 
 * __Asynchronous method calls:__ You may have noticed that while the methods
   of EchoServer are named `run` and `handle_connection`, they're invoked as
@@ -67,8 +67,8 @@ comes in three forms:
   first kicks off a background task for accepting connections on the server
   socket, then kicks off a background task for each connection.
 
-* __Reactor + Fibers:__ Celluloid::IO is a combination of Actor and Reactor
-  concepts. The blocking mechanism used by the mailboxes of Celluloid::IO
+* __Reactor + Fibers:__ `Celluloid::IO` is a combination of Actor and Reactor
+  concepts. The blocking mechanism used by the mailboxes of `Celluloid::IO`
   actors is an [nio4r-powered reactor](https://github.com/celluloid/celluloid-io/blob/master/lib/celluloid/io/reactor.rb).
   When the current task needs to make a blocking I/O call, it first makes
   a non-blocking attempt, and if the socket isn't ready the current task
