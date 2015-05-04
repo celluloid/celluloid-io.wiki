@@ -6,3 +6,4 @@
 * [mongo](https://github.com/mongodb/mongo-ruby-driver/tree/1.x-stable): MongoDB ruby driver can be patched like [this](https://github.com/rubencaro/fiber_connection_pool/blob/master/examples/reel_server_mongo/mongo-patch.rb).
 * [FiberConnectionPool](https://github.com/rubencaro/fiber_connection_pool): A generic Fiber-based connection pool. Provides examples of use of [Reel](https://github.com/celluloid/reel) with [ruby-mysql](https://github.com/rubencaro/ruby-mysql) and [mongo](https://github.com/mongodb/mongo-ruby-driver/tree/1.x-stable).
 * [Net::IRC2](https://github.com/czaks/net-irc2): A Ruby IRC library. Contains classes for creation of both clients and servers. [Example of usage](https://github.com/czaks/net-irc2/blob/master/examples/echo_bot_celluloid.rb).
+* [Celluloid::EventSource](https://github.com/Tonkpils/celluloid-eventsource): Celluloid::IO-based implementation of an EventSource client.
