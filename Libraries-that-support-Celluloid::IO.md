@@ -1,5 +1,6 @@
 * [Celluloid::Redis](https://github.com/celluloid/celluloid-redis): Adds a Celluloid::IO-based connection class to `redis-rb`
 * [Reel](https://github.com/celluloid/reel): Celluloid::IO-powered web server
+* [celluloid-io-pg-listener](https://github.com/pboling/celluloid-io-pg-listener): Celluloid::IO-powered PostgreSQL Notification Listener and Payload Actor
 * [http.rb](https://github.com/tarcieri/http.rb): HTTP client with dependency injection API for socket classes ([example](https://github.com/tarcieri/http/blob/master/examples/parallel_requests_with_celluloid.rb))
 * [Net::SSH](https://github.com/net-ssh/net-ssh) (and therefore Net::SCP and Net::SFTP): Pure Ruby SSH library. [Socket class can be overridden](https://github.com/net-ssh/net-ssh/blob/master/lib/net/ssh/transport/session.rb#L66) by passing the `:proxy` option into `Net::SSH::Transport::Session`'s constructor. **NOTE:** [Read Caveat!](https://github.com/celluloid/celluloid-io/issues/99#issuecomment-70804724)
 * [ruby-mysql](https://github.com/rubencaro/ruby-mysql): Pure Ruby MySQL connector. [Socket class can be overridden](https://github.com/rubencaro/ruby-mysql/blob/celluloid_io/lib/mysql.rb#L25) at configuration using accessors to inner socket classes.
