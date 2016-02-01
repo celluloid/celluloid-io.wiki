@@ -2,8 +2,8 @@ To use `Celluloid::IO`, define a normal Ruby class that includes `Celluloid::IO`
 The following is an example of an echo server:
 
 ```ruby
+require 'celluloid/current'
 require 'celluloid/io'
-require 'celluloid/autostart'
 
 class EchoServer
   include Celluloid::IO
